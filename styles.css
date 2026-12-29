@@ -1,0 +1,114 @@
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+  --muted: #52525b;
+  --border: #d4d4d8;
+  --accent: #0b57d0;
+  --accent-text: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.4;
+}
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.page {
+  min-height: 100vh;
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+.sim-bar, .sim-footer { width: 100%; max-width: 360px; }
+.sim-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.sim-label, .sim-footer, .muted-note { font-size: 0.875rem; color: var(--muted); margin: 0; }
+.sim-footer { text-align: center; }
+.lock-toggle {
+  padding: 7px 12px;
+  border: 1.5px solid var(--text);
+  border-radius: 999px;
+  background: var(--bg);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.lock-toggle[aria-pressed="false"] { border-color: var(--accent); color: var(--accent); }
+.phone-frame {
+  width: 100%;
+  max-width: 360px;
+  min-height: 560px;
+  border: 2px solid var(--text);
+  border-radius: 26px;
+  padding: 16px 18px 20px;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.screen-root, .screen { flex: 1; display: flex; flex-direction: column; }
+.screen { padding-top: 16px; gap: 14px; }
+.screen--center { align-items: center; text-align: center; }
+.screen-header { display: flex; align-items: center; justify-content: space-between; }
+.screen-title { margin: 0; font-size: 1.25rem; font-weight: 700; }
+.control-grid { padding: 8px 0; }
+.control-tile {
+  width: 140px;
+  height: 140px;
+  border: 1.5px solid var(--text);
+  border-radius: 22px;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.control-tile:hover { border-color: var(--accent); color: var(--accent); }
+.pin-dots { display: flex; gap: 14px; margin: 4px 0; }
+.pin-dot { width: 14px; height: 14px; border: 1.5px solid var(--text); border-radius: 50%; }
+.pin-dot--filled { background: var(--text); }
+.keypad { display: grid; grid-template-columns: repeat(3, minmax(60px, 72px)); gap: 10px; }
+.key-btn { height: 54px; border: 1.5px solid var(--border); border-radius: 999px; background: var(--bg); font-size: 1.25rem; font-weight: 600; }
+.key-btn--text { border-color: transparent; font-size: 0.9375rem; color: var(--accent); }
+.viewfinder { border: 2px dashed var(--text); border-radius: 14px; padding: 24px 14px; text-align: center; }
+.viewfinder-text { margin: 0 0 6px; font-size: 1.125rem; font-weight: 600; }
+.scan-list { display: flex; flex-direction: column; gap: 8px; }
+.sim-scan-btn, .secondary-btn {
+  padding: 11px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  font-weight: 600;
+  text-align: left;
+}
+.sim-scan-btn:hover, .secondary-btn:hover { border-color: var(--text); }
+.link-btn { border: 0; background: transparent; color: var(--accent); font-weight: 600; padding: 4px 0; }
+
+.state-word { margin: 10px 0 0; font-size: 3.25rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; }
+.problem-title { margin: 10px 0 0; font-size: 2rem; font-weight: 800; line-height: 1.15; }
+.step-text { margin: 0; font-size: 1.25rem; font-weight: 600; }
+
+.id-box { border: 1.5px solid var(--border); border-radius: 12px; padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; }
+.id-label { font-size: 0.875rem; color: var(--muted); }
+.id-value { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 1.25rem; font-weight: 700; }
+
+.hold-btn { padding: 14px 16px; border: 0; border-radius: 12px; background: var(--accent); color: var(--accent-text); font-size: 1rem; font-weight: 600; user-select: none; touch-action: none; }
+.action-row { margin-top: auto; display: flex; gap: 10px; }
+.secondary-btn { flex: 1; text-align: center; }

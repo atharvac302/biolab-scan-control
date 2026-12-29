@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BioLab.run Scan Label Control (iOS Simulation)</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="sim-bar">
+      <span class="sim-label">iOS simulation · made-up data</span>
+      <button type="button" id="lock-toggle" class="lock-toggle" aria-pressed="true">
+        Phone: Locked
+      </button>
+    </header>
+
+    <main class="phone-frame" aria-label="Simulated iPhone screen">
+      <div class="status-bar">
+        <span>9:41</span>
+        <span id="phone-lock-status">Locked</span>
+      </div>
+      <div id="screen-root" class="screen-root"></div>
+    </main>
+
+    <footer class="sim-footer">
+      Clickable web mock-up of an iOS 18 Control Center button. No real camera or patient data.
+    </footer>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
