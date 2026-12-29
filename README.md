@@ -34,10 +34,8 @@ Time five lab people using this Control Center flow against the iPhone Camera an
 
 See [docs/one-page.md](./docs/one-page.md).
 
-## Sources and AI use
+## Sources
 
 - [BioLab.run mobile app](https://biolab.run/apps/mobile)
 - [Apple: Creating controls](https://developer.apple.com/documentation/WidgetKit/Controls)
 - [Apple: Creating a camera experience for the Lock Screen](https://developer.apple.com/documentation/LockedCameraCapture/Creating-a-camera-experience-for-the-Lock-Screen)
-
-**AI use:** Implemented from the *Scan Label Control: Development Plan* specification using Antigravity to write the HTML, CSS, JavaScript modules, and documentation.
